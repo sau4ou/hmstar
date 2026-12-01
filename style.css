@@ -1,0 +1,119 @@
+
+:root{--bg:#f3eee3;--tx:#171a2e;--mu:#5d6070;--gl:rgba(255,255,255,.55);--gb:rgba(255,255,255,.85);--au:#94701f;--au2:#c9a24c;--b1:#d9b46a;--b2:#5b6bd6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#090d1d;--tx:#f2ebdb;--mu:#a5a8bd;--gl:rgba(255,255,255,.06);--gb:rgba(255,255,255,.15);--au:#e0bc72;--b1:#8a6a25;--b2:#26337a}}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.6 DM Sans,"Noto Sans Telugu",system-ui,sans-serif;overflow-x:hidden;-webkit-user-select:none;user-select:none}
+input{-webkit-user-select:text;user-select:text}body ::selection{background:transparent}input::selection{background:var(--au2);color:#000}
+img{display:block;pointer-events:none;-webkit-user-drag:none}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;mix-blend-mode:soft-light;background:repeating-linear-gradient(45deg,rgba(255,255,255,.1) 0 1px,transparent 1px 4px),repeating-linear-gradient(-45deg,rgba(0,0,0,.14) 0 1px,transparent 1px 4px),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.o{position:fixed;border-radius:50%;filter:blur(90px);z-index:0;opacity:.4;animation:dr 24s ease-in-out infinite alternate}
+.o1{width:50vmax;height:50vmax;background:var(--b1);top:-18vmax;right:-14vmax}.o2{width:46vmax;height:46vmax;background:var(--b2);bottom:-16vmax;left:-14vmax;animation-delay:-9s}
+@keyframes dr{to{transform:translate(5vmax,4vmax)}}
+.th{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.4}
+.th path{fill:none;stroke:var(--au2);stroke-width:1.5;stroke-dasharray:8 14;vector-effect:non-scaling-stroke;animation:ru 5s linear infinite}@keyframes ru{to{stroke-dashoffset:-88}}
+.g{background:var(--gl);backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);border:1px solid var(--gb);border-radius:26px;box-shadow:inset 0 1px 0 var(--gb),0 18px 44px rgba(0,0,0,.18);outline:1px dashed rgba(201,162,76,.5);outline-offset:-6px}
+main,footer,nav{position:relative;z-index:2}
+nav{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(94%,900px);display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 18px;border-radius:999px;z-index:30}
+.lg{font:700 19px/1 "Syne",serif;letter-spacing:1px}.lg small{display:block;font:600 8px/1.4 DM Sans;letter-spacing:2.4px;color:var(--au)}
+.ln{display:flex;gap:2px}.ln a{color:var(--tx);text-decoration:none;font-size:13px;padding:7px 11px;border-radius:99px;transition:background .3s}.ln a:hover{background:var(--gl)}
+.rt{display:flex;gap:6px}.pl{border:1px solid var(--gb);background:var(--gl);color:var(--tx);border-radius:99px;min-width:36px;height:36px;padding:0 12px;font:700 13px DM Sans,"Noto Sans Telugu";cursor:pointer}
+#menu{position:absolute;right:6px;top:58px;padding:8px;display:none;border-radius:20px}#menu.on{display:block;animation:pp .3s}#menu button{background:none;border:0;color:var(--tx);font:600 14px DM Sans;padding:10px 22px;cursor:pointer}
+@keyframes pp{from{opacity:0;transform:translateY(-6px) scale(.96)}}
+@media(max-width:760px){.ln{display:none}}
+section{max-width:1100px;margin:auto;padding:80px 6% 20px}
+.hero{min-height:100svh;display:grid;gap:30px;align-items:center;padding-top:110px}@media(min-width:820px){.hero{grid-template-columns:1.05fr 1fr}}
+.eb{font:700 11px DM Sans;letter-spacing:3px;text-transform:uppercase;color:var(--au);margin-bottom:16px}
+h1{font:500 clamp(46px,9vw,92px)/.98 "Syne","Noto Sans Telugu",serif;letter-spacing:-1px}h1 em{color:var(--au);font-style:italic}
+.sub{color:var(--mu);margin:20px 0 28px;max-width:470px}
+.bt{display:flex;gap:10px;flex-wrap:wrap}.b{display:inline-block;padding:14px 26px;border-radius:99px;font:700 14px DM Sans,"Noto Sans Telugu";text-decoration:none;cursor:pointer;border:1px solid var(--au2);color:var(--tx);background:transparent;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s}
+.b.f{background:linear-gradient(135deg,#e3c37c,#a67f2c);color:#1a1405;border:0}.b:hover{transform:translateY(-3px)}.b:active{transform:scale(.96)}
+.st{position:relative;height:440px}.st .a{position:absolute;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:1px solid var(--gb);animation:bo 7s ease-in-out infinite alternate}
+.st img{width:100%;height:100%;object-fit:cover}.a1{left:0;top:7%;width:52%;height:78%;border-radius:200px 200px 22px 22px}.a2{right:0;top:0;width:43%;height:52%;border-radius:200px 200px 22px 22px;animation-delay:-3s!important}.a3{right:5%;bottom:0;width:43%;height:40%;border-radius:22px;animation-delay:-5s!important}
+@keyframes bo{to{translate:0 -12px}}
+.seal{position:absolute;left:36%;bottom:-6px;width:104px;height:104px;z-index:5}.seal text{font-size:11.5px;font-weight:800;fill:var(--tx)}.seal .c{font:700 30px "Syne";fill:var(--au)}.seal .rot{transform-origin:60px 60px;animation:sp 20s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.mq{margin:14px 5%;overflow:hidden;padding:14px 0;border-radius:99px;position:relative;z-index:2}.tk{display:flex;width:max-content;animation:mk 34s linear infinite;font:italic 500 22px "Syne","Noto Sans Telugu",serif;white-space:nowrap}.tk span{padding-right:40px}@keyframes mk{to{transform:translateX(-50%)}}
+.ex{display:flex;gap:26px;align-items:center;padding:30px;flex-wrap:wrap}.nm{font:700 clamp(84px,18vw,150px)/.9 "Syne",serif;color:var(--au)}
+h2{font:500 clamp(34px,6vw,54px)/1.05 "Syne","Noto Sans Telugu",serif;margin-bottom:8px}.ld{color:var(--mu);margin-bottom:26px}
+.gr{columns:2;column-gap:12px}@media(min-width:800px){.gr{columns:3}}
+.ph{break-inside:avoid;margin-bottom:12px;border-radius:20px;overflow:hidden;cursor:pointer;border:1px solid var(--gb);transition:transform .6s cubic-bezier(.2,.8,.2,1)}.ph:hover{transform:translateY(-5px)}.ph img{width:100%}
+.sv{display:flex;justify-content:space-between;align-items:baseline;padding:18px 4px;border-bottom:1px solid var(--gb);font:500 clamp(24px,4vw,34px) "Syne","Noto Sans Telugu",serif;transition:padding .4s}.sv:hover{padding-left:14px}.sv small{font:700 12px DM Sans;color:var(--au);letter-spacing:2px}
+.gm{padding:20px;max-width:420px;margin:auto;text-align:center}canvas{width:100%;height:auto;touch-action:none;display:block;border-radius:18px;background:rgba(0,0,0,.18);margin-bottom:12px}#hud{font-weight:700;margin-bottom:12px;letter-spacing:1px}
+.ct{padding:36px 24px;text-align:center}.ct p{margin:10px 0 16px}.ct .bt{justify-content:center}
+footer{text-align:center;color:var(--mu);font-size:12px;padding:34px 6% 46px}footer a{color:var(--au);text-decoration:none;font-weight:700}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.ov{position:fixed;inset:0;z-index:80;display:none;justify-content:center;align-items:flex-start;padding:calc(20px + env(safe-area-inset-top,0px)) 14px 20px;background:rgba(5,8,20,.6);backdrop-filter:blur(10px);overflow:auto}.ov.on{display:flex;animation:pp .35s}
+.pn{width:min(100%,480px);padding:24px;background:var(--bg)}.pn h3{font:700 28px "Syne",serif}input.in{width:100%;padding:13px 14px;margin:6px 0;border-radius:10px;border:1px solid var(--gb);background:var(--gl);color:var(--tx);font:inherit}
+.rw{display:grid;grid-template-columns:3fr 1fr 1.5fr;gap:6px}.rw .in{margin:3px 0}.hd{display:flex;justify-content:space-between;align-items:center}.tt{margin:14px 0;font-weight:700}
+.bts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bts .b{text-align:center;padding:12px 8px}.er{color:#e5484d;font-size:13px;min-height:20px}
+#lb{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.8);backdrop-filter:blur(14px);padding:20px}#lb.on{display:flex;animation:pp .4s}#lb img{max-width:100%;max-height:88vh;border-radius:22px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root[data-th=kanchi]{--bg:#2a0a12;--tx:#fbeed2;--mu:#d9b9a0;--gl:rgba(255,230,190,.07);--gb:rgba(255,215,150,.2);--au:#ecc472;--au2:#c9a24c;--b1:#9b1b30;--b2:#c9791f}
+:root[data-th=mysore]{--bg:#06231a;--tx:#f6ecd0;--mu:#a9c7b5;--gl:rgba(255,255,255,.07);--gb:rgba(255,255,255,.17);--au:#e8c56f;--au2:#c9a24c;--b1:#0f7a4f;--b2:#b8860b}
+:root[data-th=peacock]{--bg:#05222b;--tx:#f3ecd2;--mu:#a3c4c6;--gl:rgba(255,255,255,.07);--gb:rgba(255,255,255,.17);--au:#f0cf7a;--au2:#c9a24c;--b1:#0e8a8a;--b2:#2745a8}
+:root[data-th=haldi]{--bg:#fbf0d2;--tx:#3a1410;--mu:#7a5a48;--gl:rgba(255,255,255,.55);--gb:rgba(255,255,255,.85);--au:#a8300f;--au2:#d9a21b;--b1:#f2b632;--b2:#d4472a}
+:root[data-th=chandan]{--bg:#efe2cc;--tx:#2d1d12;--mu:#6e5a46;--gl:rgba(255,255,255,.55);--gb:rgba(255,255,255,.85);--au:#84531a;--au2:#b88b45;--b1:#d9b57a;--b2:#8d5a2b}
+.bd{height:22px;margin:34px 0;position:relative;z-index:2;opacity:.85;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22'%3E%3Cpath d='M0 11h14M30 11h14' stroke='%23c9a24c' stroke-width='1.2'/%3E%3Cpath d='M22 3l8 8-8 8-8-8z' fill='none' stroke='%23c9a24c' stroke-width='1.2'/%3E%3Ccircle cx='22' cy='11' r='2' fill='%23c9a24c'/%3E%3C/svg%3E") repeat-x center}
+.tl{font-weight:700;margin-top:14px}.tm{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}.sw{text-align:center;width:64px}.sw small{display:block;font-size:10px;line-height:1.2;margin-top:4px;color:var(--mu)}
+.sw button{width:44px;height:44px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:transform .3s}.sw button.on{border-color:var(--tx);box-shadow:0 0 0 3px var(--au2);transform:scale(1.08)}
+#dt{position:absolute;top:0;left:0;width:100%;height:200px;z-index:1;pointer-events:none;overflow:hidden}#dp{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.wr{position:absolute;left:0;top:0;width:100%;height:24px}.wr path{fill:none;stroke:var(--au2);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.hg{position:absolute;top:13px;translate:-50% 0;transform-origin:50% 0;animation:sw 4.5s ease-in-out infinite alternate}.hg i{display:block;width:1px;margin:0 auto;background:var(--au2)}.hg svg{display:block;width:36px;height:46px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+@keyframes sw{from{rotate:-6deg}to{rotate:6deg}}
+.pt{position:absolute;top:0;opacity:.8}@keyframes fa{from{transform:translateY(-10vh) rotate(0)}to{transform:translateY(110vh) rotate(360deg)}}@keyframes ri{from{transform:translateY(105vh);opacity:0}20%{opacity:.9}to{transform:translateY(-10vh);opacity:0}}
+.fr{display:flex;justify-content:space-around;align-items:flex-end;padding:0 4%;position:relative;z-index:2;margin-top:40px}.fi{width:44px;height:52px;animation:fk 2.4s ease-in-out infinite alternate}@keyframes fk{to{filter:brightness(1.3) drop-shadow(0 0 8px currentColor);translate:0 -3px}}
+.cb{padding:12px 16px;text-align:center;max-width:460px;margin:auto;border-radius:20px}.cb h2{font:600 12px/1.4 DM Sans,"Noto Sans Telugu",sans-serif;color:var(--mu);margin-bottom:6px}.cb .b{padding:7px 14px;font-size:12px}
+.gt{display:inline-block;font:italic 500 clamp(20px,4vw,30px) "Syne","Noto Sans Telugu",serif;color:var(--au);padding:6px 20px;border:1px dashed var(--au2);border-radius:99px;margin-bottom:14px}.gt:empty{display:none}
+#menu button{display:block;width:100%;text-align:left}.sw button.x{width:auto;height:auto;border:0;background:none;color:var(--tx);font-size:12px;border-radius:0}
+.rp{position:fixed;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;border:2px solid var(--au2);box-shadow:0 0 14px var(--au2),inset 0 0 10px rgba(255,255,255,.4);pointer-events:none;z-index:300;animation:rpl 1.1s cubic-bezier(.2,.7,.3,1) forwards}@keyframes rpl{to{transform:scale(10);opacity:0}}
+.b.f{background:linear-gradient(110deg,#e3c37c,#fff0be,#a67f2c,#e3c37c);background-size:250% 100%;animation:shn 5s linear infinite}@keyframes shn{to{background-position:250% 0}}
+h2::after{content:"";display:block;width:70px;height:2px;margin-top:10px;background:linear-gradient(90deg,var(--au2),transparent)}.ct h2::after,.cb h2::after{margin-inline:auto}
+.g{box-shadow:inset 0 1px 0 var(--gb),0 24px 60px rgba(0,0,0,.24),0 0 0 1px rgba(201,162,76,.12)}
+.ph:hover{box-shadow:0 22px 44px rgba(0,0,0,.4),0 0 0 1px var(--au2)}.sv:hover{color:var(--au)}
+.hi{font-size:12px;line-height:1.5;padding:9px 0;border-bottom:1px solid var(--gb)}#hl{max-height:260px;overflow:auto;margin:8px 0}
+
+
+/* ===== v2 look ===== */
+body::before,.th,.o{display:none}
+body{font:400 16px/1.6 "DM Sans","Noto Sans Telugu",sans-serif}
+html{scroll-padding-top:64px}
+nav{position:fixed;top:0;left:0;right:0;transform:none;width:auto;border-radius:0;padding:10px 16px;background:var(--bg);border-bottom:1px solid var(--au2);z-index:30;display:flex;align-items:center;justify-content:space-between}
+.lg{font:800 17px/1 Syne,sans-serif;letter-spacing:1px}.lg small{font:600 8px "DM Sans";letter-spacing:3px}
+.ln a{font:600 12px "DM Sans";text-transform:uppercase;letter-spacing:2px;padding:8px 12px;border-radius:0}
+#menu{top:54px;right:10px;border-radius:0;box-shadow:none}
+.g{background:var(--bg);backdrop-filter:none;border:1px solid var(--au2);border-radius:0;box-shadow:none;outline:0}
+.pl{border-radius:0;border:1px solid var(--tx);background:transparent}
+.b{border-radius:0;text-transform:uppercase;letter-spacing:2px;font:800 12px Syne,"Noto Sans Telugu";padding:14px 22px}
+.b.f{background:var(--au2);color:#1a1405}
+h2{font:800 clamp(30px,7vw,52px)/1 Syne,"Noto Sans Telugu",sans-serif;text-transform:uppercase}
+.hx{position:relative;min-height:94svh;display:flex;align-items:flex-end;padding:0;max-width:none;margin:0;overflow:hidden}
+.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.82))}
+.hc{position:relative;padding:0 6% 46px;color:#fff;max-width:780px}
+.hx h1{font:800 clamp(42px,12vw,108px)/.96 Syne,"Noto Sans Telugu",sans-serif;text-transform:uppercase;letter-spacing:-1px}
+.hx h1 em{display:block;color:var(--au2);font-style:normal}
+.hx .sub{color:#eee}.hx .eb{color:#fff;margin:0 0 12px}.hx .b:not(.f){color:#fff;border-color:#fff}
+.strip{display:grid;grid-template-columns:1fr 1fr 1fr}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover}
+.stat{background:var(--au2);color:#1a1405;display:flex;flex-direction:column;justify-content:center;align-items:center;font:800 clamp(30px,9vw,60px)/1 Syne;text-align:center}
+.stat small{font:700 10px "DM Sans";letter-spacing:1px;text-transform:uppercase;padding:4px 6px 0}
+.mq{margin:34px 0;border-radius:0;background:var(--tx);color:var(--bg);padding:13px 0;overflow:hidden;transform:rotate(-1.5deg) scale(1.04);position:relative;z-index:2}
+.tk{font:800 17px Syne;font-style:normal;text-transform:uppercase;letter-spacing:2px}
+.gr{display:flex;columns:auto;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.ph{flex:none;width:68vw;max-width:300px;aspect-ratio:3/4;scroll-snap-align:start;margin:0;border-radius:0;border:0;box-shadow:8px 8px 0 var(--au2)}
+.ph img{height:100%;object-fit:cover}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sv{flex-direction:column-reverse;align-items:flex-start;justify-content:space-between;min-height:120px;padding:16px;border:1px solid var(--au2);font:700 19px/1.2 Syne,"Noto Sans Telugu",sans-serif}
+.sv:hover{padding-left:16px}.sv small{font:800 34px Syne;color:var(--au2);letter-spacing:0}
+.cx{max-width:none;margin:40px 0 0;background:var(--tx);color:var(--bg);padding:60px 6%}
+.cx .addr{opacity:.85;margin:14px 0}
+.big{display:block;font:800 clamp(30px,9vw,64px)/1.1 Syne;color:var(--au2);text-decoration:none;margin:14px 0 22px}
+.cx .b{color:var(--bg);border-color:var(--bg)}.cx .b.f{background:var(--au2);color:#1a1405;border-color:var(--au2)}
+.pr{padding:18px 6% 0;text-align:center}.pr h2{font:600 12px "DM Sans";text-transform:none;color:var(--mu)}.pr .b{padding:8px 14px;font-size:11px}
+footer{padding-bottom:90px}
+.ab{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:25;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--tx)}
+.ab a{flex:1;text-align:center;padding:16px;font:800 13px Syne,"Noto Sans Telugu";text-transform:uppercase;letter-spacing:2px;text-decoration:none;background:var(--au2);color:#1a1405}.ab a+a{background:var(--tx);color:var(--bg)}
+@media(min-width:820px){.ab{display:none}footer{padding-bottom:40px}.ph{width:300px}}
+@media(max-width:760px){.ln{display:none}}
+
+.pr h2::after{display:none}
